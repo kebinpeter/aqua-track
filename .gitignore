@@ -11,10 +11,11 @@
 *.bak
 *.swp
 
-# OS files
+# OS & IDE files
 .DS_Store
 Thumbs.db
 desktop.ini
+.idea/
 
 # Common dependencies & build outputs
 node_modules/
